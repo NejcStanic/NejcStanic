@@ -1,6 +1,6 @@
 # Živjo! 👋 Jaz sem Nejc Stanič
 
-Sem 17-letni dijak na **[ERŠ Nova Gorica](https://www.ers.si/)** 🇸🇮, ki ga navdušujejo programiranje, nove tehnologije in ustvarjanje uporabnih projektov.
+Sem 17-letni dijak na **[ERŠ Nova Gorica](https://www.ucilnice.scng.si/)** 🇸🇮, ki ga navdušujejo programiranje, nove tehnologije in ustvarjanje uporabnih projektov.
 
 ---
 
